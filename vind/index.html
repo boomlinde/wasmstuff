@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Vind</title>
+  </head>
+  <body>
+    <button id="startstop">Starta</button>
+    <table>
+      <tr>
+        <td><label for="cutoff">intensitet</label></td>
+        <td><label for="q">vinande</label></td>
+      </tr>
+      <tr>
+        <td>
+          <input
+            type="range"
+            id="cutoff"
+            name="cutoff"
+            min="0"
+            max="5"
+            step="any"
+            value="2"
+          />
+        </td>
+        <td>
+          <input
+            type="range"
+            id="q"
+            name="q"
+            min="0"
+            max="0.999"
+            step="any"
+            value="0.999"
+          />
+        </td>
+	  </tr>
+    </table>
+
+    <script src="main.js" type="module"></script>
+  </body>
+</html>

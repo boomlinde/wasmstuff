@@ -1,0 +1,7 @@
+#!/bin/bash
+exec zig build-exe audio.zig \
+	-target wasm32-freestanding \
+	-fno-entry \
+	--export=processBuffer \
+	--export=init \
+	-OReleaseSmall
