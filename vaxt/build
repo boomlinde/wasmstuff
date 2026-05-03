@@ -1,0 +1,7 @@
+#!/bin/bash
+exec zig build-exe main.zig \
+	-target wasm32-freestanding \
+	-fno-entry \
+	--export=update \
+	--export=init \
+	-OReleaseSmall
