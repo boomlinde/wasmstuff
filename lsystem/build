@@ -1,0 +1,7 @@
+#!/bin/bash
+exec zig build-exe draw.zig \
+	-target wasm32-freestanding \
+	-fno-entry \
+	--export=draw \
+	--export=line_buf \
+	-OReleaseSmall
