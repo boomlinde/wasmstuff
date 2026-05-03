@@ -1,0 +1,13 @@
+#!/bin/bash
+exec zig build-exe main.zig \
+	-target wasm32-freestanding \
+	-fno-entry \
+	--export=src_buf \
+	--export=init \
+	--export=compileAndRun \
+	--export=processBuffer \
+	--export=snappedLeft \
+	--export=snappedRight \
+	--export=left \
+	--export=right \
+	-OReleaseSmall

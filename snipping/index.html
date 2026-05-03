@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Snipping music</title>
+	</head>
+	<body style="background-color: coral;">
+		<div><pre id="crab" style="font-size: 32px;"></pre></div>
+		<div>
+			<div><textarea id="output" cols="40" rows="2" readonly style="background-color: salmon;"></textarea></div>
+			<div><textarea id="input" cols="40" rows="5" style="background-color: salmon;">
+~180
+:0        /8 [13 [8 lll-ll-l-ll-] ].
+:1 /128 - /8 [13 [8 rrr-rr-r-rr-]-].
+			</textarea></div>
+		</div>
+		<button id="play">Play</button>
+		<script src="main.js" type="module"></script>
+		<details>
+			<summary>CrabML guide</summary>
+			<ul>
+				<li><b><code>~ n</code></b> Set tempo to n BPM at 4/4</li>
+				<li><b><code>: name</code></b> Turn the following code into a macro of the given name</li>
+				<li><b><code>$ name</code></b> Call the macro at the given name</li>
+				<li><b><code>;</code></b> Return from macro that has been called</li>
+				<li><b><code>/ n</code></b> Set the note division</li>
+				<li><b><code>[n code]</code></b> Repeat the given code n times</li>
+				<li><b><code>r</code></b> snip the right claw and wait</li>
+				<li><b><code>l</code></b> snip the left claw and wait</li>
+				<li><b><code>-</code></b> wait</li>
+			</ul>
+			<div>The macros <b><code>0</code></b>, <b><code>1</code></b>, <b><code>2</code></b> and <b><code>3</code></b> are played back by the crab simultaneously if present.</div>
+	</body>
+</html>
