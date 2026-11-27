@@ -11,5 +11,7 @@ sharing data.
 * **vaxt** - plant generator
 * **vind** - wind synthesizer
 * **snipping** - crab rhythm sequencer
+* **rain** - rain-on-tent-canvas simulator
 
-Build with Zig 0.14.1. YMMV with newer versions.
+Build with Zig 0.14.1 except **rain**, which uses 0.15.2.
+YMMV with newer versions of Zig.
