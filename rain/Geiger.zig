@@ -17,5 +17,6 @@ pub fn process(self: *@This(), step: f32) bool {
 }
 
 fn calcNext(rng: *RNG, rate: f32) f32 {
-    return -@log(rng.float()) / @max(0.001, rate * rate_scale);
+    const u = @max(rng.float(), 0.000000001);
+    return -@log(u) / @max(0.001, rate * rate_scale);
 }
