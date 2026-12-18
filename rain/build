@@ -5,4 +5,5 @@ exec zig build-exe rain.zig \
 	--export=process \
 	--export=left \
 	--export=right \
+	--export=seed \
 	-OReleaseSmall

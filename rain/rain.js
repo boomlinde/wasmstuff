@@ -2,6 +2,7 @@ class Rain extends AudioWorkletProcessor {
 	constructor(options) {
 		super()
 		this.wasm = new WebAssembly.Instance(options.processorOptions.wasm_module, {});
+		this.wasm.exports.seed(Date.now() & 0xffffffff);
 	}
 
 	process(_, outputs) {
